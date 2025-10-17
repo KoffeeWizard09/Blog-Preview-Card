@@ -3,6 +3,7 @@
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 body {
@@ -22,7 +23,7 @@ body {
     max-width: 375px;
     max-height: auto;
     background: hsl(0, 0%, 100%);
-    border-radius: 10px;
+    border-radius: 20px;
     padding: 20px;
     margin: auto;
     border: 1px solid hsl(0, 0%, 7%);
@@ -30,7 +31,7 @@ body {
 }
 
 .card img {
-    border-radius: 10px;
+    border-radius: 20px;
 }
 
 .tag {
